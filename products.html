@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สินค้าและผลงาน | เว็บไซต์ของฉัน</title>
+  <style>
+    body { font-family: sans-serif; margin: 0; background: #f5f7fa; color: #333; line-height: 1.6; }
+    nav { background: #1e293b; padding: 14px 20px; display: flex; gap: 20px; justify-content: center; }
+    nav a { color: #cbd5e1; text-decoration: none; font-weight: bold; }
+    nav a:hover, nav a.active { color: #38bdf8; }
+    main { max-width: 800px; margin: 40px auto; padding: 30px; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 20px; }
+    .card { border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; }
+    .card h3 { margin-top: 0; }
+    .btn { display: inline-block; margin-top: 8px; padding: 8px 14px; background: #0284c7; color: #fff; text-decoration: none; border-radius: 6px; font-size: 14px; }
+    footer { text-align: center; padding: 20px; color: #64748b; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">หน้าแรก</a>
+    <a href="profile.html">ประวัติส่วนตัว</a>
+    <a href="products.html" class="active">สินค้า / ผลงาน</a>
+    <a href="contact.html">ติดต่อเรา</a>
+  </nav>
+
+  <main>
+    <h1>สินค้าและผลงาน</h1>
+    <div class="grid">
+      <div class="card">
+        <h3>รายการที่ 1</h3>
+        <p>คำอธิบายสั้น ๆ เกี่ยวกับสินค้าหรือโปรเจกต์ชิ้นแรก</p>
+        <p><strong>ราคา: 500 บาท</strong></p>
+        <a href="contact.html" class="btn">สอบถาม / สั่งซื้อ</a>
+      </div>
+
+      <div class="card">
+        <h3>รายการที่ 2</h3>
+        <p>คำอธิบายสั้น ๆ เกี่ยวกับสินค้าหรือโปรเจกต์ชิ้นที่สอง</p>
+        <p><strong>ราคา: 1,200 บาท</strong></p>
+        <a href="contact.html" class="btn">สอบถาม / สั่งซื้อ</a>
+      </div>
+
+      <div class="card">
+        <h3>รายการที่ 3</h3>
+        <p>คำอธิบายสั้น ๆ เกี่ยวกับสินค้าหรือโปรเจกต์ชิ้นที่สาม</p>
+        <p><strong>ราคา: 2,500 บาท</strong></p>
+        <a href="contact.html" class="btn">สอบถาม / สั่งซื้อ</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2026 My Personal Website</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อเรา | เว็บไซต์ของฉัน</title>
+  <style>
+    body { font-family: sans-serif; margin: 0; background: #f5f7fa; color: #333; line-height: 1.6; }
+    nav { background: #1e293b; padding: 14px 20px; display: flex; gap: 20px; justify-content: center; }
+    nav a { color: #cbd5e1; text-decoration: none; font-weight: bold; }
+    nav a:hover, nav a.active { color: #38bdf8; }
+    main { max-width: 800px; margin: 40px auto; padding: 30px; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    form { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+    input, textarea { padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit; }
+    button { width: fit-content; padding: 10px 20px; background: #0284c7; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
+    footer { text-align: center; padding: 20px; color: #64748b; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">หน้าแรก</a>
+    <a href="profile.html">ประวัติส่วนตัว</a>
+    <a href="products.html">สินค้า / ผลงาน</a>
+    <a href="contact.html" class="active">ติดต่อเรา</a>
+  </nav>
+
+  <main>
+    <h1>ติดต่อเรา</h1>
+    <ul>
+      <li><strong>อีเมล:</strong> <a href="mailto:example@email.com">example@email.com</a></li>
+      <li><strong>โทรศัพท์:</strong> <a href="tel:0812345678">081-234-5678</a></li>
+    </ul>
+
+    <form action="#" method="post">
+      <label for="name">ชื่อของคุณ</label>
+      <input type="text" id="name" name="name" placeholder="กรอกชื่อ..." required>
+
+      <label for="message">ข้อความ</label>
+      <textarea id="message" name="message" rows="4" placeholder="พิมพ์ข้อความที่ต้องการติดต่อ..." required></textarea>
+
+      <button type="submit">ส่งข้อความ</button>
+    </form>
+
+    <p style="margin-top: 20px;"><a href="index.html">← กลับหน้าแรก</a></p>
+  </main>
+
+  <footer>© 2026 My Personal Website</footer>
+</body>
+</html>
